@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>泰語清濁音與聲調聽辨學習平台</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header"><nav class="nav"><a class="brand" href="#home">泰語發音聽辨平台</a><button id="menuBtn" class="menu-btn">☰</button><div id="navLinks" class="nav-links"><a href="#home">首頁</a><a href="#learn">學習說明</a><a href="#minimal">清濁音練習</a><a href="#tones">聲調練習</a><a href="#faq">學習問答</a><a href="#progress">進度</a></div></nav></header>
+<main>
+<section id="home" class="hero section"><div class="hero-text"><p class="eyebrow">給台灣學習者的泰語發音練習</p><h1>泰語清濁音與聲調聽辨學習平台</h1><p>這個平台使用瀏覽器的 <strong>AI / TTS 語音合成</strong> 播放泰語題目，不需要另外上傳音檔。學習者可以練習 <strong>บ / ป、ด / ต、ง / น、ร / ล</strong>，以及低聲、降聲、升聲之間的差異。</p><div class="hero-actions"><a class="btn primary" href="#minimal">開始清濁音練習</a><a class="btn secondary" href="#tones">開始聲調練習</a></div></div><div class="hero-card"><h2>使用方式</h2><ol><li>先點「播放 AI 語音」</li><li>聽完後選出你聽到的泰文詞</li><li>查看正確答案與中文說明</li><li>錯題會自動整理在進度區</li></ol><div class="voice-panel"><label for="voiceSelect">語音選擇</label><select id="voiceSelect"><option value="">正在載入語音...</option></select><small>建議選擇 Thai / ภาษาไทย / th-TH 語音。若沒有泰語語音，瀏覽器會使用預設語音。</small></div></div></section>
+<section id="learn" class="section"><div class="section-title"><p class="eyebrow">Learn</p><h2>學習說明</h2></div><div class="learn-grid"><article class="card"><h3>子音清濁與不送氣音</h3><p><strong>บ、ด</strong> 是濁音，發音時聲帶會震動。<strong>ป、ต</strong> 是不送氣清音，氣流不強，但聲帶不震動。</p><p>對台灣學習者來說，บ / ป 常常都聽起來接近「ㄅ」，ด / ต 也容易都聽成接近「ㄉ」。注音可以幫助理解，但不能完全等同泰語發音。</p></article><article class="card"><h3>聲調聽辨</h3><p>泰語聲調不只是高低，還包含音高走向。低聲整體偏低，降聲會從較高的位置往下降，升聲則會從較低的位置往上升。</p><div class="tone-grid"><span>中聲 ─</span><span>低聲 ▁</span><span>降聲 ↘</span><span>升聲 ↗</span></div></article></div><div class="notice"><strong>重要提醒：</strong>本平台使用瀏覽器語音合成播放泰語。不同電腦、手機與瀏覽器的泰語語音品質可能不同。正式教學或研究仍建議搭配老師或母語者錄音確認。</div></section>
+<section id="minimal" class="section"><div class="section-title"><p class="eyebrow">Minimal Pairs｜ความก้องของพยัญชนะ</p><h2>清濁音與相近子音聽辨</h2><p>請聽 AI 語音，選出你聽到的詞。</p></div><div class="toolbar"><label for="minimalFilter">選擇題組</label><select id="minimalFilter"></select><button id="minimalShuffle" class="btn small secondary">隨機排序</button></div><div id="minimalCount" class="stats"></div><div id="minimalQuestions" class="question-list"></div></section>
+<section id="tones" class="section"><div class="section-title"><p class="eyebrow">Tone Discrimination｜แยกวรรณยุกต์</p><h2>泰語聲調聽辨</h2><p>請注意低聲、降聲、升聲與中聲的音高走向。</p></div><div class="toolbar"><label for="toneFilter">選擇題組</label><select id="toneFilter"></select><button id="toneShuffle" class="btn small secondary">隨機排序</button></div><div id="toneCount" class="stats"></div><div id="toneQuestions" class="question-list"></div></section>
+<section id="faq" class="section"><div class="section-title"><p class="eyebrow">FAQ</p><h2>學習問答</h2></div><div id="faqList" class="faq-list"></div></section>
+<section id="progress" class="section"><div class="section-title"><p class="eyebrow">Progress</p><h2>學習進度與錯題整理</h2></div><div class="progress-grid"><article class="card"><h3>我的練習紀錄</h3><div id="progressBox"></div><button id="resetBtn" class="btn small danger">清除進度</button></article><article class="card"><h3>錯題整理</h3><div id="mistakeBox"></div></article></div></section>
+</main><footer><p>泰語清濁音與聲調聽辨學習平台｜AI / TTS Version for Taiwanese Learners</p></footer><script src="js/script.js"></script>
+</body></html>
